@@ -8,11 +8,11 @@ Usuário entra no aplicativo com seus dados, seleciona o Menu que deseja, se for
 
 Atores: Usuário, Funcionário, Operadora Cartão de Crédito.
 
-Fluxo Básico: 
+**Fluxo Básico: **
 1 - O usuário inicia o caso de uso na Tela de Login do sistema
 2 - O usuário é direcionado a tela de seleção do Menu onde pode escolher entre 2 opções
 3 - Entrando na opção Realizar Compra (Menu Cliente) ele pode pesquisar sobre ingressos, adiciona-los ao carrinho e finalizar sua compra.
 
-Fluxo Alternativo: 
+**Fluxo Alternativo: **
 1 - O usuário escolhe a opção de Realizar venda (Menu Vendedor)
 2 - O usuário pode cadastrar o ingresso da sua festa para vender e também pode ver o andamento da venda.
