@@ -1,0 +1,1 @@
+Projeto para venda de ingressos via aplicativo(Android).Qualquer pessoa cadastrada pode vender seus ingressos para sua festa, ou selecionar a opção de compra de ingressos. O projeto terá o cadastro de vendedor e de cliente. Facilita a postagem de ingresso, venda e divulgação, já que é um sistema de rápido acesso ao consumidor.
