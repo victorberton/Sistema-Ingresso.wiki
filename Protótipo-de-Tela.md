@@ -1,1 +1,1 @@
-![](https://uploaddeimagens.com.br/images/000/864/156/full/Prototipo_Tela.png?1489802485)
+![](https://uploaddeimagens.com.br/images/000/877/727/full/Prototipo_TikOn.PNG?1490983334)
