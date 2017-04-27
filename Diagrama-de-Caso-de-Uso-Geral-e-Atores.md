@@ -25,3 +25,12 @@ Operadora Cartão - Responsável por aceitar/rejeitar pagamento.
 1 - O usuário escolhe a opção de Realizar venda (Menu Vendedor)
 
 2 - O usuário pode cadastrar o ingresso da sua festa para vender e também pode ver o andamento da venda.
+
+
+
+
+Caso de Uso - Venda Ingresso
+![](https://uploaddeimagens.com.br/images/000/902/703/full/venda_ingresso.PNG?1493329943)
+
+Caso de Uso - Comprar Ingresso
+![](https://uploaddeimagens.com.br/images/000/902/704/full/Compra_ingresso.PNG?1493330014)
