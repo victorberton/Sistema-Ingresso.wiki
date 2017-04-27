@@ -8,6 +8,9 @@ O usuário entra no menu de Realizar compra ingresso e em seguida tem a possibil
 
 
 Atores: Usuário, Funcionário, Operadora Cartão de Crédito.
+Usuário - Usuário/Cliente do sistema
+Funcionário - Usuário do sistema responsável por validar, retirar, alterar ingressos/eventos.
+Operadora Cartão - Responsável por aceitar/rejeitar pagamento.
 
 ******Fluxo Básico:******
 
