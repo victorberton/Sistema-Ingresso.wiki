@@ -31,10 +31,11 @@ Operadora Cartão - Responsável por aceitar/rejeitar pagamento.
 
 
 
-Caso de Uso - Venda Ingresso
+
+**Caso de Uso - Venda Ingresso**
 
 ![](https://uploaddeimagens.com.br/images/000/902/703/full/venda_ingresso.PNG?1493329943)
 
-Caso de Uso - Comprar Ingresso
+**Caso de Uso - Comprar Ingresso**
 
 ![](https://uploaddeimagens.com.br/images/000/902/704/full/Compra_ingresso.PNG?1493330014)
