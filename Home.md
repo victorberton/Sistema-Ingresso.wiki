@@ -23,4 +23,5 @@ Da praticidade ao usuário que vai a festas com certa frequência, pois, logando
 **1.6. Como ele funcionará?**
 
 Somente para usuários Android, contendo 2 tipos de perfil, vendedor e cliente.
+
 ...
