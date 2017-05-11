@@ -1,6 +1,6 @@
 ### **Diagrama de Classe**
 
-![](https://uploaddeimagens.com.br/images/000/877/694/full/Model_DClasse.PNG?1490982767)
+![](https://uploaddeimagens.com.br/images/000/915/458/full/Capturar.PNG?1494542414)
 
 ![](https://uploaddeimagens.com.br/images/000/901/670/full/control_view.PNG?1493247953)
 
